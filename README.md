@@ -1,6 +1,6 @@
-﻿# MOE Laravel Task
+# MOE Laravel Task
 
-Package manajemen task/workflow untuk Laravel â€” assignment, prioritas, subtask, komentar.
+Package manajemen task/workflow untuk Laravel — assignment, prioritas, subtask, komentar.
 
 ## Persyaratan
 
@@ -75,8 +75,8 @@ Task::markOverdueTasks();           // auto-mark
 ## Status Task
 
 ```
-open â†’ in_progress â†’ review â†’ completed
-  â†“         â†“
+open → in_progress → review → completed
+  ↓         ↓
 cancelled cancelled
 ```
 
@@ -97,7 +97,7 @@ class Document extends Model
 
 ## Prioritas
 
-`low` â†’ `medium` â†’ `high` â†’ `urgent`
+`low` → `medium` → `high` → `urgent`
 
 ## Konfigurasi
 
@@ -122,4 +122,4 @@ composer test
 
 ## Lisensi
 
-MIT Â© MOE (MindOfEmanizer)
+MIT © MOE (MindOfEmanizer)
