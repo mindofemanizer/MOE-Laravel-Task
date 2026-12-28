@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 
 use Moe\Task\Tests\TestCase;
 
