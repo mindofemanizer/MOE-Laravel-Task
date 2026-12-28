@@ -4,13 +4,13 @@ Package manajemen task/workflow untuk Laravel — assignment, prioritas, subtask
 
 ## Persyaratan
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Laravel `^11 | ^12 | ^13`
 
 ## Instalasi
 
 ```bash
-composer require moe/laravel-task:dev-main
+composer require moe/laravel-task:^1.0
 php artisan vendor:publish --provider="Moe\\Task\\TaskServiceProvider" --tag="moe-task-config"
 php artisan migrate
 ```
